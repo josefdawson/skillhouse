@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skill House — Learn by doing</title>
+  <meta name="description" content="Skill House is a desktop learning app with Navi and Nika. Practice real skills with guided lessons and interactive challenges.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#13101C; --purple:#845EF7; --white:#FFFFFF; --muted:rgba(255,255,255,0.72); --line:rgba(255,255,255,0.08); }
+    *{box-sizing:border-box} body{margin:0;font-family:"Instrument Sans",system-ui,sans-serif;background:var(--bg);color:var(--white);line-height:1.5}
+    .wrap{max-width:1120px;margin:0 auto;padding:28px 24px 64px}
+    .nav{display:flex;justify-content:space-between;align-items:center;padding:8px 0 40px}
+    .brand{font-family:"Outfit",sans-serif;font-weight:700;font-size:1.4rem;letter-spacing:-0.02em}
+    .brand span{color:var(--purple)}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:0.9rem}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding:24px 0 28px}
+    h1{font-family:"Outfit",sans-serif;font-size:clamp(2.2rem,5vw,4.2rem);line-height:1.05;letter-spacing:-0.03em;margin:0 0 18px}
+    h1 .accent{color:#CDBDFF}
+    .lead{font-size:1.1rem;color:var(--muted);max-width:620px;margin:0 0 28px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid transparent;transition:transform .15s ease, background .15s ease}
+    .btn:hover{transform:translateY(-1px)}
+    .btn-primary{background:var(--purple);color:#fff}
+    .btn-secondary{background:transparent;color:#fff;border-color:rgba(255,255,255,0.16)}
+    .note{margin-top:14px;color:rgba(255,255,255,0.62);font-size:0.92rem}
+    .preview{background:rgba(255,255,255,0.03);border:1px solid var(--line);border-radius:24px;padding:28px;min-height:340px;position:relative;overflow:hidden}
+    .mascot{width:180px;height:96px;background:var(--purple);border-radius:999px;position:absolute;left:40px;bottom:72px}
+    .eye{width:34px;height:10px;background:#fff;border-radius:999px;position:absolute;top:34px}
+    .eye.left{right:52px}.eye.right{right:14px}
+    .bubble{position:absolute;right:28px;top:34px;background:#fff;color:#13101C;padding:18px 20px;border-radius:18px;max-width:280px;font-size:1rem;box-shadow:0 10px 28px rgba(0,0,0,0.18)}
+    .bubble::before{content:"";position:absolute;left:-10px;bottom:24px;width:22px;height:22px;background:#fff;transform:rotate(45deg);border-radius:4px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+    .card{padding:22px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,0.02)}
+    .card h3{font-family:"Outfit",sans-serif;margin:0 0 8px;font-size:1.1rem}
+    .card p{margin:0;color:var(--muted);font-size:0.95rem}
+    .banner{margin-top:28px;padding:18px 20px;border-radius:16px;border:1px solid rgba(132,94,247,0.35);background:rgba(132,94,247,0.10);display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+    .banner strong{font-family:"Outfit",sans-serif}
+    .banner p{margin:4px 0 0;color:var(--muted)}
+    .footer{margin-top:42px;padding-top:20px;border-top:1px solid var(--line);color:rgba(255,255,255,0.55);font-size:0.9rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media (max-width: 900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.bubble{position:static;margin:0 0 24px;max-width:none}.bubble::before{display:none}.mascot{position:relative;left:0;bottom:0;margin-top:10px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <div class="brand">Skill <span>House</span></div>
+      <div class="pill">Desktop app for Windows</div>
+    </nav>
+
+    <section class="hero">
+      <div>
+        <h1>Learn real skills.<br><span class="accent">One clear lesson at a time.</span></h1>
+        <p class="lead">Skill House is a desktop learning app guided by Navi and Nika. Pick a skill, move through stages, and practice with interactive challenges that actually check your work.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="../dist/Skill-House-Setup-1.0.0.exe" download>Download for Windows</a>
+          <a class="btn btn-secondary" href="../dist/Skill-House.jar" download>Download .jar (Universal)</a>
+          <a class="btn btn-secondary" href="#features">See features</a>
+        </div>
+        <p class="note">Windows: <code>Skill-House-Setup-1.0.0.exe</code> · Universal: <code>Skill-House.jar</code> (Java). The <strong>Advanced version is coming soon</strong>.</p>
+      </div>
+
+      <div class="preview" aria-label="Skill House preview">
+        <div class="bubble">Pick a skill. I’ll guide you through every stage.</div>
+        <div class="mascot" aria-hidden="true">
+          <div class="eye left"></div>
+          <div class="eye right"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid" id="features">
+      <div class="card">
+        <h3>Guided lessons</h3>
+        <p>Navi and Nika teach in stages with clear examples, not generic filler.</p>
+      </div>
+      <div class="card">
+        <h3>Final practice</h3>
+        <p>Each skill ends with a practice check — code, conversation, strategy, and more.</p>
+      </div>
+      <div class="card">
+        <h3>Make your own skills</h3>
+        <p>Add custom skills and track progress right on your Skill House menu.</p>
+      </div>
+    </section>
+
+    <section class="banner">
+      <div>
+        <strong>Advanced version is coming soon.</strong>
+        <p>More interactive practice arenas, smarter AI coaching, and deeper skill paths.</p>
+      </div>
+      <a class="btn btn-primary" href="../dist/Skill-House-Setup-1.0.0.exe" download>Get installer</a>
+    </section>
+
+    <div class="footer">
+      <div>© Skill House</div>
+      <div>Built for focused learning.</div>
+    </div>
+  </div>
+</body>
+</html>
